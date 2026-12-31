@@ -87,6 +87,16 @@ pages: [
 ],
 ```
 
+### Fondos de la portada y Eventos
+
+Agrega las imágenes a `docs/img/fondo/`. La rotación sigue el orden de los nombres de archivo
+(`imagen2.webp` va antes de `imagen10.webp`). Ajusta `scoreboardGrid.slideshowInterval`
+en `docs/config.js` para cambiar el intervalo entre fondos y `scoreboardGrid.fadeDuration`
+para cambiar la duración del fundido. Ambos valores están en milisegundos.
+
+GitHub Pages genera la lista al publicar con Jekyll. Con el servidor local de Python,
+recarga la página para detectar los archivos nuevos.
+
 ## Desarrollo Local
 
 ```bash

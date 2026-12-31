@@ -55,14 +55,3 @@ contests.forEach((contest, i) => {
 
   grid.appendChild(div);
 });
-
-const bg = document.getElementById('bg-slideshow');
-let currentIndex = 0;
-
-siteConfig.images.forEach(src => { new Image().src = src; });
-bg.style.backgroundImage = `url('${siteConfig.images[0]}')`;
-
-setInterval(() => {
-  currentIndex = (currentIndex + 1) % siteConfig.images.length;
-  bg.style.backgroundImage = `url('${siteConfig.images[currentIndex]}')`;
-}, siteConfig.scoreboardGrid.slideshowInterval);

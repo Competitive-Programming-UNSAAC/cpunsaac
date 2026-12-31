@@ -28,20 +28,6 @@
             padding: 100px 20px 20px;
             box-sizing: border-box;
         }
-        .bg-slideshow {
-            position: fixed;
-            inset: 0;
-            background: no-repeat center center;
-            background-size: cover;
-            transition: background-image 1.5s ease-in-out;
-            z-index: 0;
-        }
-        .bg-slideshow::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at center, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.55) 100%);
-        }
         .countdowns-container {
             position: relative;
             z-index: 1;
@@ -145,6 +131,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="./slideshow.css">
 </head>
 <body>
     <div class="bg-slideshow" id="bg-slideshow"></div>
@@ -155,7 +142,7 @@
 
     <div id="countdowns-container" class="countdowns-container"></div>
 
-    <script src="config.js"></script>
+    <script src="config.js?v=fade"></script>
     <script src="nav.js"></script>
     <script>
         const now = new Date().getTime();
@@ -278,15 +265,6 @@
             updateCountdown(event, elements);
         });
     </script>
-    <script>
-        const bg = document.getElementById('bg-slideshow');
-        let idx = 0;
-        siteConfig.images.forEach(src => { new Image().src = src; });
-        bg.style.backgroundImage = `url('${siteConfig.images[0]}')`;
-        setInterval(() => {
-            idx = (idx + 1) % siteConfig.images.length;
-            bg.style.backgroundImage = `url('${siteConfig.images[idx]}')`;
-        }, siteConfig.scoreboardGrid.slideshowInterval);
-    </script>
+    <script src="slideshow.js?v=fade"></script>
 </body>
 </html>
