@@ -29,7 +29,7 @@
 
     <script>
         const scriptEl = document.createElement('script');
-        scriptEl.src = '../config.js';
+        scriptEl.src = '../config.js?v=xxvi';
         scriptEl.onload = function() {
             const fixPath = (p) => p && p.startsWith('./') ? '../' + p.slice(2) : p;
             siteConfig.org.logo = fixPath(siteConfig.org.logo);
@@ -45,7 +45,8 @@
         };
         document.body.appendChild(scriptEl);
     </script>
-    <script src="./scoreboard.js"></script>
+    <script src="./level-filter.js"></script>
+    <script src="./scoreboard.js?v=xxvi"></script>
     <script>
         // Theme toggle
         const darkCss = document.getElementById('theme-dark-css');
@@ -78,6 +79,12 @@
                 const el = document.querySelector('.card-header span[style]');
                 if (el) document.title = el.textContent.trim() + ' - Scoreboard';
                 updateToggleIcon();
+            }).catch(function(error) {
+                console.error('Error al cargar el marcador', error);
+                const container = document.getElementById('scoreboard-container');
+                if (!container.querySelector('.scoreboard')) {
+                    container.textContent = 'No se pudo cargar el marcador de ' + contest + '. ' + error.message;
+                }
             });
         } else {
             document.getElementById('scoreboard-container').innerHTML =

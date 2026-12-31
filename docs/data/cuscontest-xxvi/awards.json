@@ -1,0 +1,107 @@
+[
+  {
+    "id": "group-winner-contestants",
+    "citation": "Winner(s) of group Participantes",
+    "team_ids": [
+      "team47"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-C",
+    "citation": "First to solve problem C",
+    "team_ids": [
+      "team47"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-E",
+    "citation": "First to solve problem E",
+    "team_ids": [
+      "team47"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-F",
+    "citation": "First to solve problem F",
+    "team_ids": [
+      "team47"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-L",
+    "citation": "First to solve problem L",
+    "team_ids": [
+      "team47"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-A",
+    "citation": "First to solve problem A",
+    "team_ids": [
+      "team05"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-G",
+    "citation": "First to solve problem G",
+    "team_ids": [
+      "team05"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-H",
+    "citation": "First to solve problem H",
+    "team_ids": [
+      "team05"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-B",
+    "citation": "First to solve problem B",
+    "team_ids": [
+      "team03"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-N",
+    "citation": "First to solve problem N",
+    "team_ids": [
+      "team18"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-J",
+    "citation": "First to solve problem J",
+    "team_ids": [
+      "team04"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-K",
+    "citation": "First to solve problem K",
+    "team_ids": [
+      "team28"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-D",
+    "citation": "First to solve problem D",
+    "team_ids": [
+      "team21"
+    ]
+  },
+  {
+    "id": "first-to-solve-Cuscontest-M",
+    "citation": "First to solve problem M",
+    "team_ids": [
+      "team23"
+    ]
+  },
+  {
+    "id": "winner",
+    "citation": "Contest winner",
+    "team_ids": [
+      "team47"
+    ]
+  }
+]

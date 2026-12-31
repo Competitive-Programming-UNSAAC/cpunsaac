@@ -35,11 +35,13 @@ const siteConfig = {
     { name: "Cuscontest XXIII", year: 2024, contestUrl: "https://codeforces.com/group/gHgjxYvnJD/contest/646498", scoreboardUrl: "./scoreboard/index.html?contest=cuscontest-xxiii", platform: "DOMjudge" },
     { name: "Cuscontest XXIV",  year: 2025, contestUrl: null, scoreboardUrl: "./scoreboard/index.html?contest=cuscontest-xxiv", platform: "DOMjudge" },
     { name: "Cuscontest XXV",   year: 2026, contestUrl: null, scoreboardUrl: "./scoreboard/index.html?contest=cuscontest-xxv", platform: "DOMjudge" },
+    { name: "Cuscontest XXVI",  year: 2026, contestUrl: null, scoreboardUrl: "./scoreboard/index.html?contest=cuscontest-xxvi", platform: "DOMjudge" },
   ],
 
   scoreboardGrid: {
     columns: 3,
     slideshowInterval: 6000,
+    fadeDuration: 3000,
     maxEvents: 6,
   },
 
@@ -53,12 +55,5 @@ const siteConfig = {
     { name: "ICPC Latin America Regional 2026", url: "https://icpclatam.org/", logo: "icpc.png", startDate: "2026-11-07T09:00:00-05:00", endDate: "2026-11-07T14:00:00-05:00" },
     { name: "ICPC World Finals 2026", url: "https://icpc.global/", logo: "icpc.png", startDate: "2026-11-15T09:00:00-05:00", endDate: "2026-11-20T18:00:00-05:00" },
     { name: "ICPC Latin America Championship 2027", url: "https://icpclatam.org/", logo: "icpc.png", startDate: "2027-03-01T09:00:00-05:00", endDate: "2027-03-08T18:00:00-05:00" },
-  ],
-
-  images: [
-    "./img/imagen1.webp",
-    "./img/imagen2.webp",
-    "./img/imagen3.webp",
-    "./img/imagen4.webp",
   ],
 };

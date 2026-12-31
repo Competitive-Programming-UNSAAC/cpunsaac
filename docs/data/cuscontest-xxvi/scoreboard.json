@@ -1,0 +1,6459 @@
+{
+  "event_id": "9100",
+  "time": "2026-12-07T14:38:55.057-05:00",
+  "contest_time": "77:38:55.056",
+  "state": {
+    "started": "2026-12-04T09:00:00.000-05:00",
+    "ended": "2026-12-04T14:00:00.000-05:00",
+    "frozen": null,
+    "thawed": null,
+    "finalized": null,
+    "end_of_updates": null
+  },
+  "rows": [
+    {
+      "rank": 1,
+      "team_id": "team47",
+      "score": {
+        "num_solved": 13,
+        "total_time": 1503
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 32,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 100,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 151,
+          "first_to_solve": true
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 94,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 39,
+          "first_to_solve": true
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 158,
+          "first_to_solve": true
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 66,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 127,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 81,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 7,
+          "num_pending": 0,
+          "solved": true,
+          "time": 282,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 20,
+          "first_to_solve": true
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 57,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 76,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "team_id": "team05",
+      "score": {
+        "num_solved": 11,
+        "total_time": 1103
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 17,
+          "first_to_solve": true
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 141,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 155,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 121,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 203,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 41,
+          "first_to_solve": true
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 76,
+          "first_to_solve": true
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 101,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 48,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 55,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 105,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "team_id": "team32",
+      "score": {
+        "num_solved": 11,
+        "total_time": 1576
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 29,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 159,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 54,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 239,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 279,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 114,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 208,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 144,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 36,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 62,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 172,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "team_id": "team03",
+      "score": {
+        "num_solved": 11,
+        "total_time": 1731
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 17,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 32,
+          "first_to_solve": true
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 264,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 82,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 287,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 236,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 181,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 157,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 53,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 171,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 151,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "team_id": "team18",
+      "score": {
+        "num_solved": 10,
+        "total_time": 1350
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 38,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 95,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 121,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 241,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 158,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 255,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 174,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 46,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 180,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 22,
+          "first_to_solve": true
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "team_id": "team39",
+      "score": {
+        "num_solved": 8,
+        "total_time": 1253
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 45,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 145,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 166,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 95,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 273,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 106,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 90,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 293,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "team_id": "team11",
+      "score": {
+        "num_solved": 7,
+        "total_time": 925
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 31,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 135,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 137,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 207,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 201,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 44,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 150,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "team_id": "team06",
+      "score": {
+        "num_solved": 7,
+        "total_time": 1031
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 5,
+          "num_pending": 0,
+          "solved": true,
+          "time": 40,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 238,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 106,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 156,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 253,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 67,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 91,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "team_id": "team30",
+      "score": {
+        "num_solved": 7,
+        "total_time": 1067
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 31,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 162,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 131,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 5,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 257,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 225,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 50,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 91,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "team_id": "team45",
+      "score": {
+        "num_solved": 7,
+        "total_time": 1132
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 50,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 200,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 75,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 295,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 244,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 121,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 107,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "team_id": "team37",
+      "score": {
+        "num_solved": 7,
+        "total_time": 1209
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 49,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 80,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 149,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 267,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 275,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 122,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 247,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "team_id": "team42",
+      "score": {
+        "num_solved": 7,
+        "total_time": 1267
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 27,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 160,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 127,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 253,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 266,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 67,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 207,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "team_id": "team38",
+      "score": {
+        "num_solved": 7,
+        "total_time": 1695
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 109,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 277,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 290,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 222,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 271,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 237,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 249,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "team_id": "team04",
+      "score": {
+        "num_solved": 6,
+        "total_time": 659
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 48,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 170,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 207,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 59,
+          "first_to_solve": true
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 25,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 70,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "team_id": "team25",
+      "score": {
+        "num_solved": 6,
+        "total_time": 773
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 30,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 100,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 160,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 138,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 63,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 202,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "team_id": "team24",
+      "score": {
+        "num_solved": 6,
+        "total_time": 1079
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 56,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 7,
+          "num_pending": 0,
+          "solved": true,
+          "time": 295,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 124,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 203,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 97,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 144,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "team_id": "team28",
+      "score": {
+        "num_solved": 5,
+        "total_time": 647
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 33,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 74,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 266,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 160,
+          "first_to_solve": true
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 94,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "team_id": "team48",
+      "score": {
+        "num_solved": 5,
+        "total_time": 800
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 143,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 212,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 256,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 123,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 66,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "team_id": "team27",
+      "score": {
+        "num_solved": 5,
+        "total_time": 1075
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 207,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 127,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 279,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 232,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 170,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "team_id": "team21",
+      "score": {
+        "num_solved": 4,
+        "total_time": 365
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 29,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 45,
+          "first_to_solve": true
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 5,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 89,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 5,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 162,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "team_id": "team13",
+      "score": {
+        "num_solved": 4,
+        "total_time": 375
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 44,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 70,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 136,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 105,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "team_id": "team53",
+      "score": {
+        "num_solved": 4,
+        "total_time": 447
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 52,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 100,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 128,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 167,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "team_id": "team23",
+      "score": {
+        "num_solved": 4,
+        "total_time": 545
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 103,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 232,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 117,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 33,
+          "first_to_solve": true
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "team_id": "team19",
+      "score": {
+        "num_solved": 4,
+        "total_time": 649
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 60,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 209,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 276,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 104,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "team_id": "team09",
+      "score": {
+        "num_solved": 4,
+        "total_time": 655
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 71,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 230,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 195,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 99,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "team_id": "team14",
+      "score": {
+        "num_solved": 4,
+        "total_time": 660
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 107,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 214,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 115,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 224,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "team_id": "team31",
+      "score": {
+        "num_solved": 4,
+        "total_time": 665
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 50,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 242,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 173,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 160,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "team_id": "team16",
+      "score": {
+        "num_solved": 4,
+        "total_time": 798
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 50,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 293,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 110,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 265,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "team_id": "team33",
+      "score": {
+        "num_solved": 4,
+        "total_time": 889
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 96,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 230,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 234,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 249,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "team_id": "team07",
+      "score": {
+        "num_solved": 3,
+        "total_time": 258
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 48,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 76,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 134,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "team_id": "team36",
+      "score": {
+        "num_solved": 3,
+        "total_time": 288
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 50,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 70,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 148,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "team_id": "team34",
+      "score": {
+        "num_solved": 3,
+        "total_time": 428
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 68,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 76,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 244,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "team_id": "team46",
+      "score": {
+        "num_solved": 3,
+        "total_time": 580
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 207,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 144,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 169,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "team_id": "team51",
+      "score": {
+        "num_solved": 3,
+        "total_time": 640
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 63,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 293,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 244,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "team_id": "team54",
+      "score": {
+        "num_solved": 3,
+        "total_time": 660
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 107,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 270,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 243,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "team_id": "team35",
+      "score": {
+        "num_solved": 3,
+        "total_time": 678
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 164,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 217,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 277,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "team_id": "team20",
+      "score": {
+        "num_solved": 3,
+        "total_time": 782
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 87,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 299,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 5,
+          "num_pending": 0,
+          "solved": true,
+          "time": 276,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "team_id": "team02",
+      "score": {
+        "num_solved": 2,
+        "total_time": 292
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 168,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 124,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "team_id": "team44",
+      "score": {
+        "num_solved": 2,
+        "total_time": 346
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 83,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 6,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 263,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "team_id": "team49",
+      "score": {
+        "num_solved": 2,
+        "total_time": 454
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 70,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 9,
+          "num_pending": 0,
+          "solved": true,
+          "time": 204,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "team_id": "team50",
+      "score": {
+        "num_solved": 2,
+        "total_time": 563
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 207,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": true,
+          "time": 236,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "team_id": "team17",
+      "score": {
+        "num_solved": 1,
+        "total_time": 123
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": true,
+          "time": 83,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "team_id": "team10",
+      "score": {
+        "num_solved": 1,
+        "total_time": 147
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 147,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 4,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "team_id": "team01",
+      "score": {
+        "num_solved": 1,
+        "total_time": 191
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": true,
+          "time": 171,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "team_id": "team15",
+      "score": {
+        "num_solved": 1,
+        "total_time": 287
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": true,
+          "time": 287,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 1,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 6,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "team_id": "team52",
+      "score": {
+        "num_solved": 0,
+        "total_time": 0
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "team_id": "team40",
+      "score": {
+        "num_solved": 0,
+        "total_time": 0
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "team_id": "team43",
+      "score": {
+        "num_solved": 0,
+        "total_time": 0
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "team_id": "team41",
+      "score": {
+        "num_solved": 0,
+        "total_time": 0
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "team_id": "team22",
+      "score": {
+        "num_solved": 0,
+        "total_time": 0
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 2,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 3,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "team_id": "team26",
+      "score": {
+        "num_solved": 0,
+        "total_time": 0
+      },
+      "problems": [
+        {
+          "label": "A",
+          "problem_id": "Cuscontest-A",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "B",
+          "problem_id": "Cuscontest-B",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "C",
+          "problem_id": "Cuscontest-C",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "D",
+          "problem_id": "Cuscontest-D",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "E",
+          "problem_id": "Cuscontest-E",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "F",
+          "problem_id": "Cuscontest-F",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "G",
+          "problem_id": "Cuscontest-G",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "H",
+          "problem_id": "Cuscontest-H",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "I",
+          "problem_id": "Cuscontest-I",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "J",
+          "problem_id": "Cuscontest-J",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "K",
+          "problem_id": "Cuscontest-K",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "L",
+          "problem_id": "Cuscontest-L",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "M",
+          "problem_id": "Cuscontest-M",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        },
+        {
+          "label": "N",
+          "problem_id": "Cuscontest-N",
+          "num_judged": 0,
+          "num_pending": 0,
+          "solved": false,
+          "first_to_solve": false
+        }
+      ]
+    }
+  ]
+}

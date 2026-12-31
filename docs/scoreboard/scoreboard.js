@@ -19,10 +19,15 @@ const ScoreboardRenderer = (() => {
 
   let config = {};
 
-  async function loadJSON(path) {
+  async function loadJSON(path, required = false) {
     const res = await fetch(path);
+    if (!res.ok && required) throw new Error(`${path} (HTTP ${res.status})`);
     if (!res.ok) return null;
-    return res.json();
+    try {
+      return await res.json();
+    } catch (error) {
+      throw new Error(`JSON inválido en ${path}: ${error.message}`);
+    }
   }
 
   function escapeHtml(str) {
@@ -62,9 +67,9 @@ const ScoreboardRenderer = (() => {
     Object.assign(config, opts);
 
     const [scoreboard, teams, problems, contests, organizations] = await Promise.all([
-      loadJSON(`${config.dataPath}/scoreboard.json`),
-      loadJSON(`${config.dataPath}/teams.json`),
-      loadJSON(`${config.dataPath}/problems.json`),
+      loadJSON(`${config.dataPath}/scoreboard.json`, true),
+      loadJSON(`${config.dataPath}/teams.json`, true),
+      loadJSON(`${config.dataPath}/problems.json`, true),
       loadJSON(`${config.dataPath}/contests.json`),
       loadJSON(`${config.dataPath}/organizations.json`),
     ]);
@@ -81,7 +86,7 @@ const ScoreboardRenderer = (() => {
     const orgMap = {};
     if (organizations) organizations.forEach(o => { orgMap[o.id] = o; });
 
-    const contest = contests ? contests[0] : {};
+    const contest = (Array.isArray(contests) ? contests[0] : contests) ?? {};
     const contestName = contest.formal_name || contest.name || '';
 
     if (contest.start_time) {
@@ -94,6 +99,16 @@ const ScoreboardRenderer = (() => {
 
     initSubmissionClicks();
 
+    let visibleRows = scoreboard.rows;
+    window.initLevelFilter?.(scoreboard.rows, teamMap, rows => {
+      visibleRows = rows;
+      document.querySelector('.desktop-scoreboard tbody').innerHTML =
+        buildDesktopRows(rows, teamMap, problems) + buildSummaryRow(rows, problems);
+      document.querySelector('.mobile-scoreboard tbody').innerHTML =
+        buildMobileRows(rows, teamMap, problems);
+      initSubmissionClicks();
+    });
+
     // Load and render stats if submissions + judgements available
     const [submissions, judgements] = await Promise.all([
       loadJSON(`${config.dataPath}/submissions.json`),
@@ -101,10 +116,16 @@ const ScoreboardRenderer = (() => {
     ]);
 
     if (submissions && judgements) {
-      const statsHtml = buildStatsModal(submissions, judgements, problems, teams);
-      document.getElementById('scoreboard-container').insertAdjacentHTML('beforeend', statsHtml);
       document.getElementById('stats-btn').addEventListener('click', () => {
-        const modal = new bootstrap.Modal(document.getElementById('stats-modal'));
+        const visibleTeams = visibleRows.map(row => teamMap[row.team_id]).filter(Boolean);
+        const statsHtml = buildStatsModal(submissions, judgements, problems, visibleTeams);
+        document.getElementById('scoreboard-container').insertAdjacentHTML('beforeend', statsHtml);
+        const modalEl = document.getElementById('stats-modal');
+        const modal = new bootstrap.Modal(modalEl);
+        modalEl.addEventListener('hidden.bs.modal', () => {
+          modal.dispose();
+          modalEl.remove();
+        }, { once: true });
         modal.show();
       });
     } else {

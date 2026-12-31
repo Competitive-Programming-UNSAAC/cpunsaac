@@ -1,0 +1,1145 @@
+[
+  {
+    "last_login_time": "2026-12-30T21:06:38-05:00",
+    "last_api_login_time": "2026-12-07T17:17:33-05:00",
+    "first_login_time": "2026-12-04T09:07:14-05:00",
+    "team": null,
+    "team_id": null,
+    "roles": [
+      "admin",
+      "balloon"
+    ],
+    "type": "admin",
+    "userid": 1,
+    "id": "admin",
+    "username": "admin",
+    "name": "Administrator",
+    "email": null,
+    "last_ip": "172.21.0.1",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": "2026-12-04T15:03:37-05:00",
+    "first_login_time": "2026-12-04T09:02:46-05:00",
+    "team": null,
+    "team_id": null,
+    "roles": [
+      "judgehost"
+    ],
+    "type": null,
+    "userid": 2,
+    "id": "judgehost",
+    "username": "judgehost",
+    "name": "User for judgedaemons",
+    "email": null,
+    "last_ip": "172.21.0.4",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:23-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:45-05:00",
+    "team": "Code_Howlers",
+    "team_id": "team01",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 4,
+    "id": "team01",
+    "username": "team01",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.10",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:55:19-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T11:03:20-05:00",
+    "team": "HARTISTAS",
+    "team_id": "team02",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 5,
+    "id": "team02",
+    "username": "team02",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.142",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:31:00-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:18-05:00",
+    "team": "Humbertini Bananini",
+    "team_id": "team03",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 6,
+    "id": "team03",
+    "username": "team03",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.35",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:10-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:31-05:00",
+    "team": "Wat0n2s.cpp",
+    "team_id": "team04",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 7,
+    "id": "team04",
+    "username": "team04",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.14",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:45:43-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:21-05:00",
+    "team": "(ZVOZDOCHKA)=",
+    "team_id": "team05",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 8,
+    "id": "team05",
+    "username": "team05",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.38",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:15-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:21:10-05:00",
+    "team": "Los O(1) neuronas",
+    "team_id": "team06",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 9,
+    "id": "team06",
+    "username": "team06",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.60",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:43:06-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:48:02-05:00",
+    "team": "Ayrton's Sons",
+    "team_id": "team07",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 10,
+    "id": "team07",
+    "username": "team07",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.85",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:28-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:24:08-05:00",
+    "team": "Tercio Inferior",
+    "team_id": "team08",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 11,
+    "id": "team08",
+    "username": "team08",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.63",
+    "ip": null,
+    "enabled": false
+  },
+  {
+    "last_login_time": "2026-12-04T12:15:34-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:55:44-05:00",
+    "team": "Los embeddings",
+    "team_id": "team09",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 12,
+    "id": "team09",
+    "username": "team09",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.89",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:26:58-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:51-05:00",
+    "team": "Ctrl + C",
+    "team_id": "team10",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 13,
+    "id": "team10",
+    "username": "team10",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.16",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:20:48-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:46-05:00",
+    "team": "Dile a tu prima que me escriba",
+    "team_id": "team11",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 14,
+    "id": "team11",
+    "username": "team11",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.110",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T09:31:22-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:31:22-05:00",
+    "team": "Los MosquePerros",
+    "team_id": "team12",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 15,
+    "id": "team12",
+    "username": "team12",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.114",
+    "ip": null,
+    "enabled": false
+  },
+  {
+    "last_login_time": "2026-12-04T12:45:52-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:35:23-05:00",
+    "team": "Los pythonsitos",
+    "team_id": "team13",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 16,
+    "id": "team13",
+    "username": "team13",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.135",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:14-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:33-05:00",
+    "team": "Tef coders",
+    "team_id": "team14",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 17,
+    "id": "team14",
+    "username": "team14",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.41",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:24:28-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:32-05:00",
+    "team": "Tryhards",
+    "team_id": "team15",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 18,
+    "id": "team15",
+    "username": "team15",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.8",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:51:29-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:19:20-05:00",
+    "team": "Los six sayven",
+    "team_id": "team16",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 19,
+    "id": "team16",
+    "username": "team16",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.32",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T09:23:02-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:23:02-05:00",
+    "team": "Las mochilas de JACk's",
+    "team_id": "team17",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 20,
+    "id": "team17",
+    "username": "team17",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.139",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:08-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:22:04-05:00",
+    "team": "Coyote Vs. Lauro",
+    "team_id": "team18",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 21,
+    "id": "team18",
+    "username": "team18",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.57",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:29:28-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:28:59-05:00",
+    "team": "NVIDIA",
+    "team_id": "team19",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 22,
+    "id": "team19",
+    "username": "team19",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.82",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:43:38-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:24:28-05:00",
+    "team": "Código fantasma",
+    "team_id": "team20",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 23,
+    "id": "team20",
+    "username": "team20",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.107",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:37-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:35-05:00",
+    "team": "que tiene varios integrantes",
+    "team_id": "team21",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 24,
+    "id": "team21",
+    "username": "team21",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.26",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:43:22-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:24:07-05:00",
+    "team": "No-ping666",
+    "team_id": "team22",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 25,
+    "id": "team22",
+    "username": "team22",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.132",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:59-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:32-05:00",
+    "team": "Solo venimos por el punto",
+    "team_id": "team23",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 26,
+    "id": "team23",
+    "username": "team23",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.51",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:24-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:50:27-05:00",
+    "team": "Byteyardigans",
+    "team_id": "team24",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 27,
+    "id": "team24",
+    "username": "team24",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.75",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:20-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:23:44-05:00",
+    "team": "Compila y reza",
+    "team_id": "team25",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 28,
+    "id": "team25",
+    "username": "team25",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.5",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "los que estan por los puntos extra",
+    "team_id": "team26",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 29,
+    "id": "team26",
+    "username": "team26",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:50:34-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T10:14:45-05:00",
+    "team": "Los Pythones",
+    "team_id": "team27",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 30,
+    "id": "team27",
+    "username": "team27",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.65",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:51-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:50-05:00",
+    "team": "La Beba Army",
+    "team_id": "team28",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 31,
+    "id": "team28",
+    "username": "team28",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.31",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:50:22-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T10:07:08-05:00",
+    "team": "Los del Proceso",
+    "team_id": "team29",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 32,
+    "id": "team29",
+    "username": "team29",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.125",
+    "ip": null,
+    "enabled": false
+  },
+  {
+    "last_login_time": "2026-12-04T12:00:18-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:19:33-05:00",
+    "team": "AlexNet, ResNet y U-Net vs YOLO",
+    "team_id": "team30",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 33,
+    "id": "team30",
+    "username": "team30",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.151",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:28-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:49:42-05:00",
+    "team": "Los proyectados",
+    "team_id": "team31",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 34,
+    "id": "team31",
+    "username": "team31",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.91",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:15-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:24-05:00",
+    "team": "Cereal",
+    "team_id": "team32",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 35,
+    "id": "team32",
+    "username": "team32",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.24",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T13:32:47-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T10:14:42-05:00",
+    "team": "Tercio inferior",
+    "team_id": "team33",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 36,
+    "id": "team33",
+    "username": "team33",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.56",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:12-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:41:29-05:00",
+    "team": "KchAI",
+    "team_id": "team34",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 37,
+    "id": "team34",
+    "username": "team34",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.81",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:43:40-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:20:58-05:00",
+    "team": "Arrives",
+    "team_id": "team35",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 38,
+    "id": "team35",
+    "username": "team35",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.116",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:26:20-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:51-05:00",
+    "team": "MagIC",
+    "team_id": "team36",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 39,
+    "id": "team36",
+    "username": "team36",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.48",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:54:58-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:19:48-05:00",
+    "team": "California",
+    "team_id": "team37",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 40,
+    "id": "team37",
+    "username": "team37",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.105",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:42:10-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:55:19-05:00",
+    "team": "Tri-Hack",
+    "team_id": "team38",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 41,
+    "id": "team38",
+    "username": "team38",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.131",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:26-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:45:14-05:00",
+    "team": "Claude y 3 más",
+    "team_id": "team39",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 42,
+    "id": "team39",
+    "username": "team39",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.74",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "Agy code",
+    "team_id": "team40",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 43,
+    "id": "team40",
+    "username": "team40",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "Los HICHUR'S",
+    "team_id": "team41",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 44,
+    "id": "team41",
+    "username": "team41",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:41:59-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:24:32-05:00",
+    "team": "The original three cats",
+    "team_id": "team42",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 45,
+    "id": "team42",
+    "username": "team42",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.141",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "Engels",
+    "team_id": "team43",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 46,
+    "id": "team43",
+    "username": "team43",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:25:09-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:46:26-05:00",
+    "team": "LDBs",
+    "team_id": "team44",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 47,
+    "id": "team44",
+    "username": "team44",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.148",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:38-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:16:27-05:00",
+    "team": "The +Z's is back",
+    "team_id": "team45",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 48,
+    "id": "team45",
+    "username": "team45",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.22",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:24:45-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T10:24:19-05:00",
+    "team": "Team Rayaditos",
+    "team_id": "team46",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 49,
+    "id": "team46",
+    "username": "team46",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.47",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:26:18-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:19:37-05:00",
+    "team": "SaleEnUpsolving",
+    "team_id": "team47",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 50,
+    "id": "team47",
+    "username": "team47",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.71",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:32:15-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:19:46-05:00",
+    "team": "Los Proyectados",
+    "team_id": "team48",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 51,
+    "id": "team48",
+    "username": "team48",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.42",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:39:14-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T10:02:58-05:00",
+    "team": "Los  McLovin",
+    "team_id": "team49",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 52,
+    "id": "team49",
+    "username": "team49",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.68",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:27:03-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:19:59-05:00",
+    "team": "404 Not found",
+    "team_id": "team50",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 53,
+    "id": "team50",
+    "username": "team50",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.96",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T13:53:42-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:20:20-05:00",
+    "team": "Los tralaleritos",
+    "team_id": "team51",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 54,
+    "id": "team51",
+    "username": "team51",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.92",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "!JensenHuang::AlwaysLoyal",
+    "team_id": "team52",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 55,
+    "id": "team52",
+    "username": "team52",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:47:25-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:20:19-05:00",
+    "team": "TheLast",
+    "team_id": "team53",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 56,
+    "id": "team53",
+    "username": "team53",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.147",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T12:43:42-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:17:52-05:00",
+    "team": "Porelponderado",
+    "team_id": "team54",
+    "roles": [
+      "team"
+    ],
+    "type": "team",
+    "userid": 57,
+    "id": "team54",
+    "username": "team54",
+    "name": "",
+    "email": null,
+    "last_ip": "10.10.28.117",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "scoreboard1",
+    "team_id": "scoreboard1",
+    "roles": [
+      "jury",
+      "team"
+    ],
+    "type": "judge",
+    "userid": 58,
+    "id": "scoreboard1",
+    "username": "scoreboard1",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": null,
+    "last_api_login_time": null,
+    "first_login_time": null,
+    "team": "scoreboard2",
+    "team_id": "scoreboard2",
+    "roles": [
+      "jury",
+      "team"
+    ],
+    "type": "judge",
+    "userid": 59,
+    "id": "scoreboard2",
+    "username": "scoreboard2",
+    "name": "",
+    "email": null,
+    "last_ip": null,
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:31:22-05:00",
+    "last_api_login_time": null,
+    "first_login_time": "2026-12-04T09:31:38-05:00",
+    "team": null,
+    "team_id": null,
+    "roles": [
+      "balloon"
+    ],
+    "type": null,
+    "userid": 60,
+    "id": "balloon",
+    "username": "balloon",
+    "name": "",
+    "email": null,
+    "last_ip": "10.20.41.163",
+    "ip": null,
+    "enabled": true
+  },
+  {
+    "last_login_time": "2026-12-04T11:26:10-05:00",
+    "last_api_login_time": "2026-12-04T14:02:04-05:00",
+    "first_login_time": "2026-12-04T09:34:38-05:00",
+    "team": null,
+    "team_id": null,
+    "roles": [
+      "admin"
+    ],
+    "type": "admin",
+    "userid": 61,
+    "id": "admin2",
+    "username": "admin2",
+    "name": "",
+    "email": null,
+    "last_ip": "10.20.84.59",
+    "ip": null,
+    "enabled": true
+  }
+]

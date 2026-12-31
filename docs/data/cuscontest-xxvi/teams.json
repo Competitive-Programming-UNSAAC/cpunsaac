@@ -1,0 +1,1088 @@
+[
+  {
+    "location": null,
+    "organization_id": null,
+    "hidden": true,
+    "group_ids": [
+      "system"
+    ],
+    "affiliation": null,
+    "nationality": null,
+    "photo": [
+      {
+        "href": "contests/Cuscontest/teams/domjudge/photo",
+        "mime": "image/jpeg",
+        "filename": "photo.jpg",
+        "width": 320,
+        "height": 200
+      }
+    ],
+    "teamid": 1,
+    "id": "domjudge",
+    "icpc_id": null,
+    "label": "domjudge",
+    "name": "DOMjudge",
+    "display_name": null,
+    "public_description": null
+  },
+  {
+    "location": {
+      "description": "LAB 301-1"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 3,
+    "id": "team01",
+    "icpc_id": null,
+    "label": "team01",
+    "name": "Code_Howlers",
+    "display_name": "Code_Howlers",
+    "public_description": "- Jose Christopher Coarity Apaza\n- Leonardo Machacca Palomino\n- Emanuel Farfan Vasquez"
+  },
+  {
+    "location": {
+      "description": "LAB 306-4"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 4,
+    "id": "team02",
+    "icpc_id": null,
+    "label": "team02",
+    "name": "HARTISTAS",
+    "display_name": "HARTISTAS",
+    "public_description": "- David Willkerson Salazar Delgado\n- Gabriela Carmen Vargas Farfán\n- Jack Fabrissio Chaman Huanca"
+  },
+  {
+    "location": {
+      "description": "LAB 302-1"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 5,
+    "id": "team03",
+    "icpc_id": null,
+    "label": "team03",
+    "name": "Humbertini Bananini",
+    "display_name": "Humbertini Bananini",
+    "public_description": "- Diego Mauricio Champi Pareja\n- Edwin Paolo Kaique Mesicano Huaman\n- Luis Humberto Laurel Huaman"
+  },
+  {
+    "location": {
+      "description": "LAB 301-6"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 6,
+    "id": "team04",
+    "icpc_id": null,
+    "label": "team04",
+    "name": "Wat0n2s.cpp",
+    "display_name": "Wat0n2s.cpp",
+    "public_description": "- Rosy Aurely Montalvo Solórzano\n- Jhoel Fabrizzio Magaña Osorio"
+  },
+  {
+    "location": {
+      "description": "LAB 302-6"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 7,
+    "id": "team05",
+    "icpc_id": null,
+    "label": "team05",
+    "name": "(ZVOZDOCHKA)=",
+    "display_name": "(ZVOZDOCHKA)=",
+    "public_description": "- Condori Rayo Edgar\n- Estacio Medrano Amilcar\n- Castro Pari Rayneld Fidel"
+  },
+  {
+    "location": {
+      "description": "LAB 303-1"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 8,
+    "id": "team06",
+    "icpc_id": null,
+    "label": "team06",
+    "name": "Los O(1) neuronas",
+    "display_name": "Los O(1) neuronas",
+    "public_description": "- Jhair Quispe Hancco\n- Neysa Dayana Huarhua Enciso\n- Trisano Mescco Conde"
+  },
+  {
+    "location": {
+      "description": "LAB 304-1"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 9,
+    "id": "team07",
+    "icpc_id": null,
+    "label": "team07",
+    "name": "Ayrton's Sons",
+    "display_name": "Ayrton's Sons",
+    "public_description": "- Lucas Remo Chacón Blanco\n- Marco Antonio Aroni Perez\n- Luis Fernando Huamán Fernandéz"
+  },
+  {
+    "location": {
+      "description": "LAB 303-6"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 10,
+    "id": "team08",
+    "icpc_id": null,
+    "label": "team08",
+    "name": "Tercio Inferior",
+    "display_name": "Tercio Inferior",
+    "public_description": "- Cesar Andersson Saire Hancco\r\n- Raul Franshesco Vasquez Mamani\r\n- Abelardo Ttito Quispe"
+  },
+  {
+    "location": {
+      "description": "LAB 304-6"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 11,
+    "id": "team09",
+    "icpc_id": null,
+    "label": "team09",
+    "name": "Los embeddings",
+    "display_name": "Los embeddings",
+    "public_description": "- Luis Fernando Gallegos Ballon\n- Ausgusto Fernando Mamani Palomino\n- Eddy Arnold Cruz Ccanchi"
+  },
+  {
+    "location": {
+      "description": "LAB 301-5"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 12,
+    "id": "team10",
+    "icpc_id": null,
+    "label": "team10",
+    "name": "Ctrl + C",
+    "display_name": "Ctrl + C",
+    "public_description": "- Joe Guillermo Torre Cano\n- Rolando Cano Nuñez\n- George Davis Ccalta Arce"
+  },
+  {
+    "location": {
+      "description": "LAB 305-1"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 13,
+    "id": "team11",
+    "icpc_id": null,
+    "label": "team11",
+    "name": "Dile a tu prima que me escriba",
+    "display_name": "Dile a tu prima que me escriba",
+    "public_description": "- Alvaro Alonso Ayte Noa\n- Diego Alonso Quispe Castilla\n- Gabriel Caleb Suca Hilares"
+  },
+  {
+    "location": {
+      "description": "LAB 305-6"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 14,
+    "id": "team12",
+    "icpc_id": null,
+    "label": "team12",
+    "name": "Los MosquePerros",
+    "display_name": "Los MosquePerros",
+    "public_description": "- Jose Francisco Quentasi Juachin\r\n- Richard Rodriguez Huaylla\r\n- Luis Alejandro Ramos Aguirre"
+  },
+  {
+    "location": {
+      "description": "LAB 306-1"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 15,
+    "id": "team13",
+    "icpc_id": null,
+    "label": "team13",
+    "name": "Los pythonsitos",
+    "display_name": "Los pythonsitos",
+    "public_description": "- Adrian Fabricio Ccahuaya Quispe\n- Daniel Casazola Leon\n- Alfred Smit Bolivar Alegre"
+  },
+  {
+    "location": {
+      "description": "LAB 302-5"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 16,
+    "id": "team14",
+    "icpc_id": null,
+    "label": "team14",
+    "name": "Tef coders",
+    "display_name": "Tef coders",
+    "public_description": "- José Alberto Mendoza Leon\n- Dreik Mervin Samuel Arce Llanos\n- Josseph Fabrizio Nuñez Bravo"
+  },
+  {
+    "location": {
+      "description": "LAB 301-2"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 17,
+    "id": "team15",
+    "icpc_id": null,
+    "label": "team15",
+    "name": "Tryhards",
+    "display_name": "Tryhards",
+    "public_description": "- Antony Albert Huanca Oviedo\n- Elvira Cutipa Condori\n- Zahid Anthony Contreras Pinto"
+  },
+  {
+    "location": {
+      "description": "LAB 302-2"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 18,
+    "id": "team16",
+    "icpc_id": null,
+    "label": "team16",
+    "name": "Los six sayven",
+    "display_name": "Los six sayven",
+    "public_description": "- Lizardo Ronaldinho Diaz Gutierrez\n- Hugo Ricardo Romero Paredes\n- Chanin Fernando Huaman Farfan"
+  },
+  {
+    "location": {
+      "description": "LAB 306-6"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 19,
+    "id": "team17",
+    "icpc_id": null,
+    "label": "team17",
+    "name": "Las mochilas de JACk's",
+    "display_name": "Las mochilas de JACk's",
+    "public_description": "- Elvis Raul Suca Hancco\n- Jack Ttito Elizar\n- Ccansaya-chaiza-ronald Ytali"
+  },
+  {
+    "location": {
+      "description": "LAB 303-2"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 20,
+    "id": "team18",
+    "icpc_id": null,
+    "label": "team18",
+    "name": "Coyote Vs. Lauro",
+    "display_name": "Coyote Vs. Lauro",
+    "public_description": "- Adriel Alfredo Llactahuamani Ayala\n- Steffano Ricardo Caballero Zegarra\n- Renzo Sebastian Quispe Pinares"
+  },
+  {
+    "location": {
+      "description": "LAB 304-2"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 21,
+    "id": "team19",
+    "icpc_id": null,
+    "label": "team19",
+    "name": "NVIDIA",
+    "display_name": "NVIDIA",
+    "public_description": "- Juan Carlos Sallo Ccahuana\n- Michael Omy Rojas Martinez\n- Antony Pavel Paucar Charalla"
+  },
+  {
+    "location": {
+      "description": "LAB 305-2"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 22,
+    "id": "team20",
+    "icpc_id": null,
+    "label": "team20",
+    "name": "Código fantasma",
+    "display_name": "Código fantasma",
+    "public_description": "- Jhoel Qquenta Qquelcca\n- Roy Arturo Yucra Huaman\n- Beltran Quispe Chui"
+  },
+  {
+    "location": {
+      "description": "LAB 301-7"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 23,
+    "id": "team21",
+    "icpc_id": null,
+    "label": "team21",
+    "name": "que tiene varios integrantes",
+    "display_name": "que tiene varios integrantes",
+    "public_description": "- Sandro Alexander Salluca Chile\n- Sandro Alexander Salluca Chile\n- Sandro Alexander Salluca Chile"
+  },
+  {
+    "location": {
+      "description": "LAB 306-2"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 24,
+    "id": "team22",
+    "icpc_id": null,
+    "label": "team22",
+    "name": "No-ping666",
+    "display_name": "No-ping666",
+    "public_description": "- Ilimani Hancco Arisaca\n- Roy Rudecindo Tarraga Taiña\n- Alexander Quispe Ccapa"
+  },
+  {
+    "location": {
+      "description": "LAB 302-7"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 25,
+    "id": "team23",
+    "icpc_id": null,
+    "label": "team23",
+    "name": "Solo venimos por el punto",
+    "display_name": "Solo venimos por el punto",
+    "public_description": "- Luis David Medma Canlla\n- Jhoel Alex Luicho Quispe\n- Jhon William Huanca Alcca"
+  },
+  {
+    "location": {
+      "description": "LAB 303-7"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 26,
+    "id": "team24",
+    "icpc_id": null,
+    "label": "team24",
+    "name": "Byteyardigans",
+    "display_name": "Byteyardigans",
+    "public_description": "- Luis Angel Mogrovejo Ccorimanya\n- Angel Ismael Alvarez Catunta\n- Joan Gonzalo Quispe Checya"
+  },
+  {
+    "location": {
+      "description": "LAB 301-3"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 27,
+    "id": "team25",
+    "icpc_id": null,
+    "label": "team25",
+    "name": "Compila y reza",
+    "display_name": "Compila y reza",
+    "public_description": "- David Araoz Lupinta\n- Lurancy Marilu Chipa Altamirano\n- Diego Abraham Tunque Mamani"
+  },
+  {
+    "location": {
+      "description": "LAB 304-7"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 28,
+    "id": "team26",
+    "icpc_id": null,
+    "label": "team26",
+    "name": "los que estan por los puntos extra",
+    "display_name": "los que estan por los puntos extra",
+    "public_description": "- Flavio Antony Cabeza Huillca\n- Lino Zeynt Huaracallo Arenas\n- Anghelo Jhulino Villalobos Usca"
+  },
+  {
+    "location": {
+      "description": "LAB 303-5"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 29,
+    "id": "team27",
+    "icpc_id": null,
+    "label": "team27",
+    "name": "Los Pythones",
+    "display_name": "Los Pythones",
+    "public_description": "- Eddy Fernando Flores Mamani\n- George Bryan Smith Yupanqui Yupanqui\n- Roly Galileo Quiñones Espirilla"
+  },
+  {
+    "location": {
+      "description": "LAB 302-3"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 30,
+    "id": "team28",
+    "icpc_id": null,
+    "label": "team28",
+    "name": "La Beba Army",
+    "display_name": "La Beba Army",
+    "public_description": "- Victor Joseph Yuri Morales Valeriano\n- Diego Stephano Estrella Vilca\n- Jose Luis Ancco Quispe"
+  },
+  {
+    "location": {
+      "description": "LAB 305-7"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 31,
+    "id": "team29",
+    "icpc_id": null,
+    "label": "team29",
+    "name": "Los del Proceso",
+    "display_name": "Los del Proceso",
+    "public_description": "- Orlando Clemente Lopez\r\n- Jean Franco Colque Galindo\r\n- Emmi Daniela Huaman Tairo"
+  },
+  {
+    "location": {
+      "description": "LAB 306-7"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 32,
+    "id": "team30",
+    "icpc_id": null,
+    "label": "team30",
+    "name": "AlexNet, ResNet y U-Net vs YOLO",
+    "display_name": "AlexNet, ResNet y U-Net vs YOLO",
+    "public_description": "- Juan Daniel Masco Rodriguez\n- Richard Braulio Puma Condori\n- Joseph Smith Merma Flores"
+  },
+  {
+    "location": {
+      "description": "LAB 304-5"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 33,
+    "id": "team31",
+    "icpc_id": null,
+    "label": "team31",
+    "name": "Los proyectados",
+    "display_name": "Los proyectados",
+    "public_description": "- Crhistian Basty Phocco Hancco\n- Jherson Maddox Ramos Camacho\n- Jose Luis Eguiluz Huallpa"
+  },
+  {
+    "location": {
+      "description": "LAB 301-8"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 34,
+    "id": "team32",
+    "icpc_id": null,
+    "label": "team32",
+    "name": "Cereal",
+    "display_name": "Cereal",
+    "public_description": "- Jose Omar Miranda Totocayo\n- Jose Omar Miranda Totocayo"
+  },
+  {
+    "location": {
+      "description": "LAB 303-3"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 35,
+    "id": "team33",
+    "icpc_id": null,
+    "label": "team33",
+    "name": "Tercio inferior",
+    "display_name": "Tercio inferior",
+    "public_description": "- Cristian Alexander Huaman Paucar\n- Yupanqui Arocutipa Misael Jaret\n- Diego Manuel Cabrera Tupayachi"
+  },
+  {
+    "location": {
+      "description": "LAB 304-3"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 36,
+    "id": "team34",
+    "icpc_id": null,
+    "label": "team34",
+    "name": "KchAI",
+    "display_name": "KchAI",
+    "public_description": "- Jhael Gutierrez Celos\n- Luis Rey Meza Huaman\n- Franz Aldair Paucar Hancco"
+  },
+  {
+    "location": {
+      "description": "LAB 305-5"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 37,
+    "id": "team35",
+    "icpc_id": null,
+    "label": "team35",
+    "name": "Arrives",
+    "display_name": "Arrives",
+    "public_description": "- Erick Jeampiers Huanca Quispe\n- Carlos Eduardo Salas Vilca\n- Luis Fernando Peña Huarco"
+  },
+  {
+    "location": {
+      "description": "LAB 302-8"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 38,
+    "id": "team36",
+    "icpc_id": null,
+    "label": "team36",
+    "name": "MagIC",
+    "display_name": "MagIC",
+    "public_description": "- Isel Yuliana Ticona Quispe\n- Celia Quispe Quispe\n- Mirian Lucero Ancco Ancalla"
+  },
+  {
+    "location": {
+      "description": "LAB 305-3"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 39,
+    "id": "team37",
+    "icpc_id": null,
+    "label": "team37",
+    "name": "California",
+    "display_name": "California",
+    "public_description": "- José Snayder Mita Puma\n- Gabriel Inkari Ramos Vilca\n- Gladys Eliana Chacon Condori"
+  },
+  {
+    "location": {
+      "description": "LAB 306-3"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 40,
+    "id": "team38",
+    "icpc_id": null,
+    "label": "team38",
+    "name": "Tri-Hack",
+    "display_name": "Tri-Hack",
+    "public_description": "- José Samuel Sanchez Garcia\n- Keidy Sharmely Cochama Mamani\n- Coral Bridney Wayra Cuadros Morales"
+  },
+  {
+    "location": {
+      "description": "LAB 303-8"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 41,
+    "id": "team39",
+    "icpc_id": null,
+    "label": "team39",
+    "name": "Claude y 3 más",
+    "display_name": "Claude y 3 más",
+    "public_description": "- Oscar David Barrientos Huillca\n- Brayan Rodrigo Quispe Castillo\n- Denis Jair Cancinas Cardenas"
+  },
+  {
+    "location": {
+      "description": "LAB 304-8"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 42,
+    "id": "team40",
+    "icpc_id": null,
+    "label": "team40",
+    "name": "Agy code",
+    "display_name": "Agy code",
+    "public_description": "- Eduardo Sebastian Achahui Jiménez\n- Marco Abel Gallegos Silva"
+  },
+  {
+    "location": {
+      "description": "LAB 305-8"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 43,
+    "id": "team41",
+    "icpc_id": null,
+    "label": "team41",
+    "name": "Los HICHUR'S",
+    "display_name": "Los HICHUR'S",
+    "public_description": "- Joseph Jesus Callañaupa Salcedo\n- Hernan Washington Ramos Alata"
+  },
+  {
+    "location": {
+      "description": "LAB 306-5"
+    },
+    "organization_id": "PRINC",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Principiante",
+    "nationality": "PER",
+    "teamid": 44,
+    "id": "team42",
+    "icpc_id": null,
+    "label": "team42",
+    "name": "The original three cats",
+    "display_name": "The original three cats",
+    "public_description": "- Corwin Arturo García Condori\n- Carlos Miguel Aucapuri Corimanya\n- Eduardo Franco Rodríguez Tunque"
+  },
+  {
+    "location": {
+      "description": "LAB 301-4"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 45,
+    "id": "team43",
+    "icpc_id": null,
+    "label": "team43",
+    "name": "Engels",
+    "display_name": "Engels",
+    "public_description": "- Gutierrez Cueva Luis Angel\n- Gutierrez Cueva Luis Angel"
+  },
+  {
+    "location": {
+      "description": "LAB 306-8"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 46,
+    "id": "team44",
+    "icpc_id": null,
+    "label": "team44",
+    "name": "LDBs",
+    "display_name": "LDBs",
+    "public_description": "- Gisel Dayana Farfan Gomez\n- Luz Diana Ancasi Aymachoque\n- Wilfredo Chino Choquenaira"
+  },
+  {
+    "location": {
+      "description": "LAB 301-9"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 47,
+    "id": "team45",
+    "icpc_id": null,
+    "label": "team45",
+    "name": "The +Z's is back",
+    "display_name": "The +Z's is back",
+    "public_description": "- Elvis Jair Casafranca Benavides\n- Brayan Antoni Higuera Halanocca\n- Yeferson Supa Cusipaucar"
+  },
+  {
+    "location": {
+      "description": "LAB 302-9"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 48,
+    "id": "team46",
+    "icpc_id": null,
+    "label": "team46",
+    "name": "Team Rayaditos",
+    "display_name": "Team Rayaditos",
+    "public_description": "- Ian Piero Yana Cuno\n- Dayana Angela Castilla Vargas"
+  },
+  {
+    "location": {
+      "description": "LAB 303-9"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 49,
+    "id": "team47",
+    "icpc_id": null,
+    "label": "team47",
+    "name": "SaleEnUpsolving",
+    "display_name": "SaleEnUpsolving",
+    "public_description": "- Jhon Efrain Quispe Chura\n- Oscar Alex Quispe Chura\n- Andres Aparicio Auccacusi Quispe Ynga"
+  },
+  {
+    "location": {
+      "description": "LAB 302-4"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 50,
+    "id": "team48",
+    "icpc_id": null,
+    "label": "team48",
+    "name": "Los Proyectados",
+    "display_name": "Los Proyectados",
+    "public_description": "- Juan Carlos Vargas Quispe\n- Sayry Daniel Hancco Checya\n- Harid Fausto Navarro Estrada"
+  },
+  {
+    "location": {
+      "description": "LAB 303-4"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 51,
+    "id": "team49",
+    "icpc_id": null,
+    "label": "team49",
+    "name": "Los  McLovin",
+    "display_name": "Los  McLovin",
+    "public_description": "- Rodrigo Santiago Bernales Alvarez\n- Royer Sota Solorzano\n- Saul Rodrigo Alata Arce"
+  },
+  {
+    "location": {
+      "description": "LAB 304-9"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 52,
+    "id": "team50",
+    "icpc_id": null,
+    "label": "team50",
+    "name": "404 Not found",
+    "display_name": "404 Not found",
+    "public_description": "- Andy Jefferson Zevallos Yanqui\n- Natan Mamani Flores\n- Marco Rosauro Polo Chura"
+  },
+  {
+    "location": {
+      "description": "LAB 304-4"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 53,
+    "id": "team51",
+    "icpc_id": null,
+    "label": "team51",
+    "name": "Los tralaleritos",
+    "display_name": "Los tralaleritos",
+    "public_description": "- Kevin Heli Choquecahua Gutierrez\n- Emerson Arias Salas\n- Rodrigo Hurtado Quispe"
+  },
+  {
+    "location": {
+      "description": "LAB 305-9"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 54,
+    "id": "team52",
+    "icpc_id": null,
+    "label": "team52",
+    "name": "!JensenHuang::AlwaysLoyal",
+    "display_name": "!JensenHuang::AlwaysLoyal",
+    "public_description": "- Erick Sebastian Chuchon Valdez\n- Jhon Andherson Quispe Llavilla"
+  },
+  {
+    "location": {
+      "description": "LAB 306-9"
+    },
+    "organization_id": "AVANZ",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Avanzado",
+    "nationality": "PER",
+    "teamid": 55,
+    "id": "team53",
+    "icpc_id": null,
+    "label": "team53",
+    "name": "TheLast",
+    "display_name": "TheLast",
+    "public_description": "- Alex Berrios Thea\n- Jose Carlos Leon Maldonado"
+  },
+  {
+    "location": {
+      "description": "LAB 305-4"
+    },
+    "organization_id": "INTER",
+    "hidden": false,
+    "group_ids": [
+      "contestants"
+    ],
+    "affiliation": "Intermedio",
+    "nationality": "PER",
+    "teamid": 56,
+    "id": "team54",
+    "icpc_id": null,
+    "label": "team54",
+    "name": "Porelponderado",
+    "display_name": "Porelponderado",
+    "public_description": "- Brayan Isau Choque Mamani\n- Nilson Leonel Zuloaga Ccopa\n- Franklin Gilberto Mamani Condori"
+  },
+  {
+    "location": null,
+    "organization_id": null,
+    "hidden": true,
+    "group_ids": [
+      "jury"
+    ],
+    "affiliation": null,
+    "nationality": null,
+    "teamid": 57,
+    "id": "scoreboard1",
+    "icpc_id": null,
+    "label": "scoreboard1",
+    "name": "scoreboard1",
+    "display_name": null,
+    "public_description": "scoreboard1"
+  },
+  {
+    "location": null,
+    "organization_id": null,
+    "hidden": true,
+    "group_ids": [
+      "jury"
+    ],
+    "affiliation": null,
+    "nationality": null,
+    "teamid": 58,
+    "id": "scoreboard2",
+    "icpc_id": null,
+    "label": "scoreboard2",
+    "name": "scoreboard2",
+    "display_name": null,
+    "public_description": "scoreboard2"
+  }
+]

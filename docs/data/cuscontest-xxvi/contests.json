@@ -1,0 +1,19 @@
+[
+  {
+    "formal_name": "Cuscontest",
+    "scoreboard_type": "pass-fail",
+    "start_time": "2026-12-04T09:00:00-05:00",
+    "end_time": "2026-12-04T14:00:00-05:00",
+    "scoreboard_thaw_time": null,
+    "duration": "5:00:00.000",
+    "scoreboard_freeze_duration": null,
+    "cid": 2,
+    "id": "Cuscontest",
+    "name": "Cuscontest",
+    "shortname": "Cuscontest",
+    "allow_submit": true,
+    "runtime_as_score_tiebreaker": false,
+    "warning_message": null,
+    "penalty_time": 20
+  }
+]

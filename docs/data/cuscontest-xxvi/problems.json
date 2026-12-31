@@ -1,0 +1,282 @@
+[
+  {
+    "ordinal": 0,
+    "probid": 4,
+    "short_name": "A",
+    "rgb": "#DCBEFF",
+    "color": "thistle",
+    "label": "A",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-A/statement",
+        "mime": "application/pdf",
+        "filename": "A.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-A",
+    "name": "Sala de Cámaras",
+    "test_data_count": 23
+  },
+  {
+    "ordinal": 1,
+    "probid": 5,
+    "short_name": "B",
+    "rgb": "#911EB4",
+    "color": "darkorchid",
+    "label": "B",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-B/statement",
+        "mime": "application/pdf",
+        "filename": "B.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-B",
+    "name": "Te Conozco",
+    "test_data_count": 20
+  },
+  {
+    "ordinal": 2,
+    "probid": 6,
+    "short_name": "C",
+    "rgb": "#F58231",
+    "color": "coral",
+    "label": "C",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-C/statement",
+        "mime": "application/pdf",
+        "filename": "C.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-C",
+    "name": "Alucinación Lineal",
+    "test_data_count": 17
+  },
+  {
+    "ordinal": 3,
+    "probid": 7,
+    "short_name": "D",
+    "rgb": "#157320",
+    "color": "forestgreen",
+    "label": "D",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-D/statement",
+        "mime": "application/pdf",
+        "filename": "D.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-D",
+    "name": "Retiro del Banco",
+    "test_data_count": 16
+  },
+  {
+    "ordinal": 4,
+    "probid": 8,
+    "short_name": "E",
+    "rgb": "#FFE119",
+    "color": "gold",
+    "label": "E",
+    "time_limit": 2,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-E/statement",
+        "mime": "application/pdf",
+        "filename": "E.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-E",
+    "name": "Poesía de un Hombre Roto",
+    "test_data_count": 18
+  },
+  {
+    "ordinal": 5,
+    "probid": 9,
+    "short_name": "F",
+    "rgb": "#E6194B",
+    "color": "crimson",
+    "label": "F",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-F/statement",
+        "mime": "application/pdf",
+        "filename": "F.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-F",
+    "name": "Hidratación Nivel idiot",
+    "test_data_count": 16
+  },
+  {
+    "ordinal": 6,
+    "probid": 10,
+    "short_name": "G",
+    "rgb": "#4363D8",
+    "color": "royalblue",
+    "label": "G",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-G/statement",
+        "mime": "application/pdf",
+        "filename": "G.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-G",
+    "name": "Estudiando Bajo Fuego",
+    "test_data_count": 16
+  },
+  {
+    "ordinal": 7,
+    "probid": 11,
+    "short_name": "H",
+    "rgb": "#469990",
+    "color": "cadetblue",
+    "label": "H",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-H/statement",
+        "mime": "application/pdf",
+        "filename": "H.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-H",
+    "name": "Sonidos en la Biblioteca",
+    "test_data_count": 20
+  },
+  {
+    "ordinal": 8,
+    "probid": 12,
+    "short_name": "I",
+    "rgb": "#000000",
+    "color": "black",
+    "label": "I",
+    "time_limit": 3,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-I/statement",
+        "mime": "application/pdf",
+        "filename": "I.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-I",
+    "name": "Falso Wasted",
+    "test_data_count": 20
+  },
+  {
+    "ordinal": 9,
+    "probid": 13,
+    "short_name": "J",
+    "rgb": "#9A6324",
+    "color": "sienna",
+    "label": "J",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-J/statement",
+        "mime": "application/pdf",
+        "filename": "J.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-J",
+    "name": "El Malcriado del CCI",
+    "test_data_count": 16
+  },
+  {
+    "ordinal": 10,
+    "probid": 14,
+    "short_name": "K",
+    "rgb": "#ffffff",
+    "color": "white",
+    "label": "K",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-K/statement",
+        "mime": "application/pdf",
+        "filename": "K.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-K",
+    "name": "La Traición del Delegado",
+    "test_data_count": 21
+  },
+  {
+    "ordinal": 11,
+    "probid": 15,
+    "short_name": "L",
+    "rgb": "#BFEF45",
+    "color": "greenyellow",
+    "label": "L",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-L/statement",
+        "mime": "application/pdf",
+        "filename": "L.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-L",
+    "name": "Chisme Nivel 5 Estrellas",
+    "test_data_count": 21
+  },
+  {
+    "ordinal": 12,
+    "probid": 16,
+    "short_name": "M",
+    "rgb": "#42D4F4",
+    "color": "mediumturquoise",
+    "label": "M",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-M/statement",
+        "mime": "application/pdf",
+        "filename": "M.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-M",
+    "name": "El Secuestro de Crucinta",
+    "test_data_count": 23
+  },
+  {
+    "ordinal": 13,
+    "probid": 17,
+    "short_name": "N",
+    "rgb": "#8f8b8d",
+    "color": "gray",
+    "label": "N",
+    "time_limit": 1,
+    "statement": [
+      {
+        "href": "contests/Cuscontest/problems/Cuscontest-N/statement",
+        "mime": "application/pdf",
+        "filename": "N.pdf"
+      }
+    ],
+    "attachments": [],
+    "id": "Cuscontest-N",
+    "name": "Fuego Amigo",
+    "test_data_count": 21
+  }
+]
