@@ -233,3 +233,37 @@ body {
     font-size: 0.8rem;
   }
 }
+
+[data-theme="light"] .contest-card {
+  background: rgba(255, 255, 255, .9);
+  border-color: rgba(57, 96, 147, .2);
+  box-shadow: 0 3px 16px rgba(30, 57, 93, .12);
+  color: #192f4b;
+}
+
+[data-theme="light"] .contest-card.latest,
+[data-theme="light"] .contest-card:hover {
+  border-color: #4783cf;
+}
+
+[data-theme="light"] .edition-roman,
+[data-theme="light"] .card-platform-name {
+  color: inherit;
+}
+
+[data-theme="light"] .card-links {
+  border-color: #dce3ee;
+}
+
+[data-theme="light"] .card-link + .card-link::before {
+  color: #8695ab;
+}
+
+[data-theme="light"] .edition-year,
+[data-theme="light"] .card-link {
+  color: #1959a6;
+}
+
+[data-theme="light"] .card-link:hover {
+  text-decoration: underline;
+}
