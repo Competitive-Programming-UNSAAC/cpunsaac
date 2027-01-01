@@ -30,13 +30,6 @@ window.initLevelFilter = function (rows, teamMap, onFilter) {
     }
     .level-filter button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
     .level-filter span { margin-left: .4rem; opacity: .8; font-variant-numeric: tabular-nums; }
-    @media (prefers-reduced-motion: no-preference) {
-      .level-filter .stats-btn:active { transform: scale(.96); }
-      .level-filter .stats-btn[aria-pressed="true"] { transform: translateY(-2px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .level-filter .stats-btn { transition: none; }
-    }
     @media (max-width: 576px) {
       .level-filter .stats-btn { font-size: .72rem; padding: .4rem .6rem; }
     }

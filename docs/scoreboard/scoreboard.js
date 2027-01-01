@@ -100,14 +100,13 @@ const ScoreboardRenderer = (() => {
     initSubmissionClicks();
 
     let visibleRows = scoreboard.rows;
-    document.getElementById('history-btn').addEventListener('click', () => {
-      showRankHistory(visibleRows, teamMap, contest);
-    });
-    let filterVersion = 0;
     window.initLevelFilter?.(scoreboard.rows, teamMap, rows => {
       visibleRows = rows;
-      const version = ++filterVersion;
-      filterTeamRows(rows, problems, () => version === filterVersion);
+      document.querySelector('.desktop-scoreboard tbody').innerHTML =
+        buildDesktopRows(rows, teamMap, problems) + buildSummaryRow(rows, problems);
+      document.querySelector('.mobile-scoreboard tbody').innerHTML =
+        buildMobileRows(rows, teamMap, problems);
+      initSubmissionClicks();
     });
 
     // Load and render stats if submissions + judgements available
