@@ -1,0 +1,209 @@
+#history-modal .modal-body {
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.history-caption {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.history-caption span {
+  font-size: .78rem;
+  opacity: .85;
+}
+
+.history-chart {
+  margin: .75rem .65rem 0 2rem;
+  position: relative;
+}
+
+.history-chart svg {
+  display: block;
+  overflow: visible;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+#history-modal {
+  --first-fill: #86efac;
+  --first-outline: #14532d;
+  --tooltip-bg: #101b30;
+  --tooltip-text: #f8fafc;
+  --tooltip-border: #ffffff40;
+}
+
+[data-theme="light"] #history-modal {
+  --first-fill: #1daa1d;
+  --first-outline: #0d551c;
+  --tooltip-bg: #fff;
+  --tooltip-text: #192f4b;
+  --tooltip-border: #cbd8ea;
+}
+
+.history-star, .history-tooltip.is-first strong::before {
+  color: var(--first-fill);
+  -webkit-text-stroke: 1px var(--first-outline);
+  font-size: 17px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.history-tooltip.is-first strong::before {
+  content: '★';
+  margin-right: .3rem;
+  vertical-align: middle;
+}
+
+.history-firsts .history-star {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #0005);
+}
+
+.history-chart svg.has-selection + .history-firsts .history-star:not(.active) {
+  opacity: .25;
+}
+
+.history-tooltip {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  max-width: min(16rem, 90%);
+  padding: .5rem .75rem;
+  border: 1px solid var(--tooltip-border);
+  border-left: 4px solid var(--team-color);
+  border-radius: .5rem;
+  background: var(--tooltip-bg);
+  color: var(--tooltip-text);
+  box-shadow: 0 3px 12px #0003;
+  font-size: .8rem;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.history-tooltip strong {
+  display: block;
+}
+
+.history-axis {
+  position: absolute;
+  inset: 0 auto 0 -2rem;
+  font-size: .72rem;
+  pointer-events: none;
+}
+
+.history-axis span {
+  position: absolute;
+  right: -1.5rem;
+  white-space: nowrap;
+  line-height: 0;
+}
+
+.history-times {
+  display: flex;
+  justify-content: space-between;
+  margin: .75rem -1em 0;
+  font-size: .75rem;
+  opacity: .8;
+}
+
+#history-minute {
+  display: block;
+  width: calc(100% - 1.65rem);
+  margin: .5rem 0 1rem 1.5rem;
+  accent-color: #3285ef;
+  cursor: pointer;
+}
+
+.history-standings {
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.history-heading, .history-standings li {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr 5rem 8rem;
+  align-items: center;
+  padding: .45rem 0;
+  text-align: right;
+}
+
+.history-heading strong {
+  grid-column: span 2;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.history-heading span, #history-modal small {
+  font-size: .78rem;
+  opacity: .8;
+}
+
+.history-standings li {
+  border-top: 1px solid rgba(128, 128, 128, .22);
+}
+
+.history-standings li:first-child {
+  font-weight: 700;
+}
+
+.history-standings li span:first-child {
+  border-left: 4px solid var(--team-color);
+  padding-left: .4rem;
+  text-align: left;
+}
+
+.history-line {
+  stroke-width: 1.5;
+  opacity: .8;
+}
+
+.history-line.inspected {
+  stroke-width: 3;
+  opacity: 1;
+}
+
+.history-chart svg.has-selection .history-line {
+  opacity: .13;
+}
+
+.history-chart svg.has-selection .history-line.active {
+  opacity: 1;
+  stroke-width: 3;
+}
+
+.history-standings button {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.history-standings button:hover, .history-standings button[aria-pressed="true"] {
+  text-decoration: underline;
+  text-decoration-color: var(--team-color);
+  text-underline-offset: .2rem;
+}
+
+@media (max-width: 576px) {
+  #history-modal .modal-body, #history-modal .modal-header {
+    padding: 1rem;
+  }
+
+  .history-heading, .history-standings li {
+    grid-template-columns: 2rem 1fr 4rem 6rem;
+    font-size: .8rem;
+  }
+
+  .history-heading span {
+    font-size: .68rem;
+  }
+}

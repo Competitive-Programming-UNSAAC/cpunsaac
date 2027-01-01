@@ -18,3 +18,12 @@
   inset: 0;
   background: radial-gradient(ellipse at center, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.55) 100%);
 }
+
+[data-theme="light"] body {
+  background: #edf3fa;
+  color: #192f4b;
+}
+
+[data-theme="light"] .bg-slideshow::after {
+  background: rgba(235, 242, 252, .62);
+}

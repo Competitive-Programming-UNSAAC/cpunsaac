@@ -100,13 +100,14 @@ const ScoreboardRenderer = (() => {
     initSubmissionClicks();
 
     let visibleRows = scoreboard.rows;
+    document.getElementById('history-btn').addEventListener('click', () => {
+      showRankHistory(visibleRows, teamMap, contest);
+    });
+    let filterVersion = 0;
     window.initLevelFilter?.(scoreboard.rows, teamMap, rows => {
       visibleRows = rows;
-      document.querySelector('.desktop-scoreboard tbody').innerHTML =
-        buildDesktopRows(rows, teamMap, problems) + buildSummaryRow(rows, problems);
-      document.querySelector('.mobile-scoreboard tbody').innerHTML =
-        buildMobileRows(rows, teamMap, problems);
-      initSubmissionClicks();
+      const version = ++filterVersion;
+      filterTeamRows(rows, problems, () => version === filterVersion);
     });
 
     // Load and render stats if submissions + judgements available
@@ -131,6 +132,61 @@ const ScoreboardRenderer = (() => {
     } else {
       const btn = document.getElementById('stats-btn');
       if (btn) btn.style.display = 'none';
+    }
+  }
+
+  async function filterTeamRows(rows, problems, isCurrent) {
+    const visibleIds = new Set(rows.map(row => String(row.team_id)));
+    const firstId = String(rows[0]?.team_id);
+    const desktop = document.querySelector('.desktop-scoreboard tbody');
+    const mobile = document.querySelector('.mobile-scoreboard tbody');
+    const body = desktop.offsetWidth ? desktop : mobile;
+    const animate = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+    const positions = new Map();
+    const leaving = [];
+
+    // La fila de resumen no tiene identificador, pero también se desplaza.
+    for (const row of body.rows) {
+      if (animate && !row.hidden) {
+        positions.set(row.dataset.teamExternalId, row.getBoundingClientRect().top);
+      }
+      for (const animation of row.getAnimations()) animation.cancel();
+      if (!animate || row.hidden) continue;
+      if (row.dataset.teamExternalId && !visibleIds.has(row.dataset.teamExternalId)) {
+        leaving.push(row.animate([
+          { opacity: 1 }, { opacity: 0 },
+        ], { duration: 130, easing: 'ease-in', fill: 'forwards' }));
+      }
+    }
+    if (leaving.length) {
+      await Promise.allSettled(leaving.map(animation => animation.finished));
+      if (!isCurrent()) return;
+      for (const animation of leaving) animation.cancel();
+    }
+
+    for (const table of [desktop, mobile]) {
+      for (const row of table.querySelectorAll('tr[data-team-external-id]')) {
+        row.hidden = !visibleIds.has(row.dataset.teamExternalId);
+        row.classList.toggle('sortorderswitch', row.dataset.teamExternalId === firstId);
+      }
+    }
+    desktop.lastElementChild.outerHTML = buildSummaryRow(rows, problems);
+    if (!animate) return;
+
+    // Invertir el desplazamiento de las filas que siguen visibles y animar hasta su destino.
+    for (const row of body.rows) {
+      if (row.hidden) continue;
+      const previousTop = positions.get(row.dataset.teamExternalId);
+      if (previousTop == null) {
+        row.animate([{ opacity: 0 }, { opacity: 1 }],
+          { duration: 180, delay: 80, fill: 'backwards', easing: 'ease-out' });
+      } else {
+        const delta = previousTop - row.getBoundingClientRect().top;
+        if (delta) row.animate([
+          { transform: `translateY(${delta}px)` },
+          { transform: 'translateY(0)' },
+        ], { duration: 300, easing: 'cubic-bezier(.2,.7,.3,1)' });
+      }
     }
   }
 
@@ -223,7 +279,9 @@ const ScoreboardRenderer = (() => {
       <div class="col-12">
         <span style="font-weight: bold;">${escapeHtml(contestName)}</span>
         <button class="stats-btn" id="stats-btn" title="Estadísticas"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="10" width="3" height="5" rx="0.5"/><rect x="5.5" y="6" width="3" height="9" rx="0.5"/><rect x="10" y="2" width="3" height="13" rx="0.5"/></svg></button>
-        <button class="stats-btn" id="theme-toggle" onclick="toggleTheme()" title="Cambiar tema"></button>
+        <button class="stats-btn" id="history-btn" type="button" title="Evolución del puntaje en el tiempo" aria-label="Evolución del puntaje en el tiempo" aria-haspopup="dialog">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 2v12h14M3.5 10l4-4 3 2 4-5"/></svg>
+        </button>
         <div class="legend-inline">
           <span class="legend-item"><span class="legend-dot first"></span>Resuelto primero</span>
           <span class="legend-item"><span class="legend-dot solved"></span>Resuelto</span>
@@ -368,7 +426,7 @@ const ScoreboardRenderer = (() => {
       const hasModal = team.public_description || team.affiliation || (team.location && team.location.description);
       const rowClick = hasModal ? ` style="cursor:pointer" data-bs-toggle="modal" data-bs-target="#team-modal-${row.team_id}"` : '';
 
-      html += `<tr${cls}${rowClick}>`;
+      html += `<tr${cls} data-team-external-id="${row.team_id}"${rowClick}>`;
       html += `<td class="scorepl">${row.rank}</td>`;
       html += flagCode && config.flagsPath
         ? `<td class="scoreaf"><a><img class="countryflag" loading="lazy" src="${config.flagsPath}/${flagCode}.svg" alt="${team.nationality}"></a></td>`
