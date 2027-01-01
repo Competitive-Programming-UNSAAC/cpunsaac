@@ -104,6 +104,9 @@ function showRankHistory(rows, teamMap, contest) {
   ).join('') + `<line y2="${height}" stroke="currentColor" stroke-dasharray="4 4"/>`;
   const cursor = svg.querySelector('line');
   const lines = svg.querySelectorAll('.history-line');
+  const firsts = modal.querySelector('.history-firsts');
+  firsts.replaceChildren();
+  const markers = new Map();
   let selectedTeam;
   function highlight(id) {
     selectedTeam = selectedTeam === id ? null : id;
@@ -113,6 +116,9 @@ function showRankHistory(rows, teamMap, contest) {
       path.line.classList.toggle('active', active);
       path.button.setAttribute('aria-pressed', active);
       if (active) svg.insertBefore(path.line, cursor);
+    }
+    for (const marker of markers.values()) {
+      marker.star.classList.toggle('active', marker.entries.some(entry => entry.team.id === selectedTeam));
     }
   }
 
@@ -132,6 +138,31 @@ function showRankHistory(rows, teamMap, contest) {
     path.item.append(path.rankCell, path.button, path.solvedCell, path.penaltyCell);
     list.append(path.item);
   }
+  // Dos equipos pueden lograr primeras aceptaciones en el mismo punto del gráfico.
+  for (const row of rows) {
+    for (const problem of row.problems) {
+      if (!problem.first_to_solve || !problem.solved || !Number.isFinite(problem.time)) continue;
+      const minute = problem.time;
+      const team = history[minute].find(entry => entry.id === row.team_id);
+      const top = teamY(team);
+      const key = minute + ':' + top;
+      if (!markers.has(key)) {
+        const star = document.createElement('span');
+        star.className = 'history-star';
+        star.textContent = '★';
+        star.style.left = 100 * minute / end + '%';
+        star.style.top = top + 'px';
+        firsts.append(star);
+        markers.set(key, { minute, top, star, entries: [] });
+      }
+      const marker = markers.get(key);
+      const name = paths.get(team.id).button.textContent;
+      marker.entries.push({ team, text: `${problem.label} · ${name} · ${team.rank}º` });
+      marker.star.setAttribute('aria-label', `Primero en resolver, minuto ${minute}: ` +
+        marker.entries.map(entry => entry.text).join(', '));
+    }
+  }
+
   const ticks = modal.querySelector('.history-times');
   ticks.replaceChildren();
   for (let i = 0; i <= 5; i++) {
@@ -179,11 +210,23 @@ function showRankHistory(rows, teamMap, contest) {
     const time = Math.max(0, Math.min(end, end * left / bounds.width));
     let minute = Math.floor(time);
 
+    let marker;
+    let radius = event.pointerType === 'touch' ? 14 : 8;
+    for (const candidate of markers.values()) {
+      const delta = Math.hypot(left - bounds.width * candidate.minute / end, top - candidate.top);
+      if (delta < radius) {
+        marker = candidate;
+        radius = delta;
+      }
+    }
+    if (marker) minute = marker.minute;
+
     // En pantallas táctiles el dedo puede caer a varios píxeles del trazo.
     const target = document.elementFromPoint(event.clientX, event.clientY);
-    let nearest;
+    let nearest = marker?.entries[0].team;
     let distance = event.pointerType === 'touch' ? 16 : 5;
     for (const team of history[minute]) {
+      if (marker) break;
       const line = paths.get(team.id).line;
       if (line === target) {
         nearest = team;
@@ -211,8 +254,12 @@ function showRankHistory(rows, teamMap, contest) {
     inspectedLine = path.line;
     inspectedLine.classList.add('inspected');
     tooltip.style.setProperty('--team-color', path.color);
-    tooltip.querySelector('strong').textContent = path.button.textContent;
-    tooltip.querySelector('span').textContent = `Puesto ${nearest.rank}º · Minuto ${minute}`;
+    tooltip.classList.toggle('is-first', Boolean(marker));
+    tooltip.querySelector('strong').textContent = marker
+      ? `Primero en resolver · Minuto ${minute}` : path.button.textContent;
+    tooltip.querySelector('span').textContent = marker
+      ? marker.entries.map(entry => entry.text).join('\n')
+      : `Puesto ${nearest.rank}º · Minuto ${minute}`;
     tooltip.hidden = false;
     const width = tooltip.offsetWidth;
     const side = left + width + 12 <= bounds.width ? left + 12 : left - width - 12;
